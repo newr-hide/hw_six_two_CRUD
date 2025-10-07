@@ -1,0 +1,36 @@
+.block-create-notes {
+    max-width: 600px;
+    position: relative;
+}
+
+.title-block-create {
+    font-size: large;
+    font-size: 18px;
+    margin-right: 20px;
+    padding-left: 20px;
+}
+
+.area-create-note {
+    width: 400px;
+    resize: none;
+    padding: 20px;
+    margin: 10px;
+    padding-right: 32px;
+    
+}
+
+.btn-create-note {
+    background-image: url('https://img.icons8.com/?size=100&id=100004&format=png&color=1A1A1A');
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+    border: 1px solid black;
+
+    position: absolute;
+    bottom: 25px;
+    right: 140px;
+}

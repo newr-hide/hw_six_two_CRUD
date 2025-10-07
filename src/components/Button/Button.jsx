@@ -1,0 +1,8 @@
+import S from './Button.module.css'
+
+
+export function Button(props) {
+    return(
+        <button {...props}></button>
+    )
+}
